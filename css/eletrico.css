@@ -1,5 +1,5 @@
-/* ===== CABEÇALHO ===== */
 
+/* ===== CONFIGURAÇÕES GERAIS ===== */
 
 * {
     margin: 0;
@@ -7,19 +7,18 @@
     box-sizing: border-box;
 }
 
-
 html, body {
     width: 100%;
     min-height: 100%;
 }
 
-
 body {
-    background-color: #F5F4EF;
     font-family: Arial, sans-serif;
-    color: #303642;
+    background-color: #FFFFFF;
+    color: #202B43;
 }
 
+/* ===== CABEÇALHO ===== */
 
 .navbar {
     background-color: #202B43;
@@ -27,177 +26,137 @@ body {
     min-height: 95px;
     padding: 15px 5%;
 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #FFFFFF;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 35px;
+    height: 35px;
+    max-width: 35px;
+    max-height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 25px;
+}
+
+.logo h2 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+/* MENU */
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.navbar nav a:hover {
+    background-color: #46536F;
+    color: #FFFFFF;
+}
+
+/* PÁGINA SELECIONADA */
+
+.navbar nav a.ativo {
+    background-color: #46536F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+/* ===== BANNER ===== */
+
+.banner {
+    min-height: 190px;
+    padding: 30px 5%;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-
-    box-sizing: border-box;
-}
-
-
-/* LOGO */
-
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-
-.logo img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
-    border-radius: 25px;
-}
-
-
-.logo h2 {
-    color: #FFFFFF;
-    font-size: 28px;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    margin: 0;
-}
-
-/* LOGO */
-
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-
-.logo img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
-    border-radius: 25px;
-}
-
-
-.logo h2 {
-    color: #FFFFFF;
-    font-size: 28px;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    margin: 0;
-}
-
-
-/* MENU */
-
-
-.navbar nav {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-
-.navbar nav a {
-    color: #FFFFFF;
-    text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-size: 17px;
-
-
-    padding: 12px 18px;
-    border-radius: 10px;
-
-
-    transition: 0.3s;
-}
-
-
-/* EFEITO AO PASSAR O MOUSE */
-
-
-.navbar nav a:hover {
-    background-color: #344563;
-}
-
-
-/* PÁGINA ATUAL */
-
-
-.navbar nav a.ativo {
-    background-color: #344563;
-    font-weight: bold;
-}
-
-
-
-
-
-
-
-/* BANNER */
-
-
-.banner {
-    min-height: 330px;
     background: linear-gradient(
-        120deg,
+        110deg,
         #FFF8D9,
-        #FBE9A9
+        #FBE9A9,
+        #F6D978
     );
+
     border-bottom: 2px solid #EBCB42;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 35px 8%;
-    gap: 25px;
 }
-
-
-
 
 .banner-texto {
-    max-width: 600px;
+    max-width: 700px;
 }
-
-
 
 .subtitulo {
-    color: #EBCB42;
+    font-size: 13px;
     font-weight: bold;
     letter-spacing: 3px;
-    font-size: 13px;
+    color: #B89A24;
 }
 
-
-.banner h1 {
+.banner-texto h1 {
     font-family: "Arial Black", Arial, sans-serif;
     font-size: 36px;
-    margin: 15px 0;
     color: #202B43;
+    margin: 12px 0;
 }
 
-
-
-.banner p {
+.banner-texto p {
     font-size: 16px;
-    line-height: 1.7;
-    margin-bottom: 25px;
-}    
+    line-height: 1.5;
+    max-width: 550px;
+}
 
+/* IMAGEM DO POKÉMON NO BANNER */
+
+.banner-imagem {
+    width: 190px;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 .banner-imagem img {
-    width: 240px;
-    max-width: 100%;
-   
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
-
-
-/* ===== COLEÇÃO ===== */
-
+/* ===== CONTEÚDO PRINCIPAL ===== */
 
 .colecao {
     max-width: 1200px;
@@ -205,321 +164,260 @@ body {
     margin: 40px auto;
 }
 
+/* TÍTULO DA COLEÇÃO */
 
 .titulo-colecao {
     text-align: center;
     margin-bottom: 30px;
 }
 
-
 .titulo-colecao h2 {
-    color: #202B43;
-    font-size: 28px;
+    font-size: 26px;
     margin-bottom: 10px;
-    padding-left: 12px;
-    align-items: center;
+    color: #202B43;
 }
 
+/* QUANTIDADE */
 
+.quantidade {
+    color: #B89A24;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 10px;
+}
 
+/* MENSAGENS */
 
+#carregando,
+#erro {
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}
 
+#carregando {
+    color: #B89A24;
+}
+
+#erro {
+    color: #B32645;
+}
 
 /* ===== GRID DOS POKÉMON ===== */
 
-
 .grid-pokemon {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(3, 260px);
+    justify-content: center;
+    gap: 24px;
 }
-
-
-
 
 /* ===== CARDS ===== */
 
-
 .card-pokemon {
+    width: 260px;
+    min-height: 390px;
     background-color: #FFFFFF;
     border: 2px solid #EBCB42;
     border-radius: 14px;
-    padding: 18px;
+    padding: 12px;
+    text-align: center;
+
     display: flex;
     flex-direction: column;
     align-items: center;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    transition: 0.3s;
-}
 
+    box-shadow: 0 4px 12px rgba(91, 80, 20, 0.12);
+
+    transition: 0.3s;
+    overflow: hidden;
+}
 
 .card-pokemon:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.13);
+    box-shadow: 0 7px 16px rgba(235, 203, 66, 0.35);
 }
-
-
-
 
 /* NÚMERO DO POKÉMON */
 
-
 .numero-pokemon {
     width: 100%;
-    text-align: right;
-
-
-    color: #777777;
+    text-align: left;
     font-family: "Courier New", monospace;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: bold;
+    color: #777777;
 }
 
-
-
-
-/* IMAGEM */
-
+/* IMAGEM DO POKÉMON */
 
 .imagem-pokemon {
-    width: 175px;
+    width: 170px;
     height: 155px;
-
-
     object-fit: contain;
-
-
-    margin: 5px auto;
-    display:block
+    margin: 8px auto;
+    display: block;
 }
 
-
-
-
-/* NOME */
-
+/* NOME DO POKÉMON */
 
 .nome-pokemon {
-    color: #202B43;
+    font-family: Arial, sans-serif;
     font-size: 20px;
-    text-align: center;
     margin-bottom: 12px;
+    color: #202B43;
 }
 
-
-
-
 /* TIPOS */
-
 
 .tipos-pokemon {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 8px;
-
-
+    gap: 5px;
     margin-bottom: 18px;
 }
 
-
 .tipo {
-    background-color: #EBCB42;
-    color: #303642;
-
-
-    padding: 6px 13px;
+    background-color: #FFF1B8;
+    color: #806713;
+    border: 1px solid #EBCB42;
     border-radius: 20px;
-
-
+    padding: 5px 12px;
     font-size: 12px;
     font-weight: bold;
-    text-transform: uppercase;
 }
 
-
-
-
-/* INFORMAÇÕES */
-
+/* ===== INFORMAÇÕES DOS POKÉMON ===== */
 
 .informacoes-pokemon {
     width: 100%;
+    border-top: 1px solid #FBE9A9;
+    margin-top: auto;
+    padding-top: 12px;
 
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-
-
-    border-top: 1px solid #D9DEE8;
-    padding-top: 15px;
-
-
-    text-align: center;
-}
-
-
-.informacoes-pokemon div {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    align-items: center;
+    gap: 8px;
 }
 
-
-.informacoes-pokemon span {
-    color: #777777;
-    font-size: 12px;
+.informacoes-pokemon div {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
 }
 
-
+.informacoes-pokemon span,
 .informacoes-pokemon strong {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
     color: #202B43;
-    font-size: 14px;
 }
-
-
-
 
 /* ===== RODAPÉ ===== */
-
 
 .rodape {
     background-color: #202B43;
     color: #FFFFFF;
-
-
     width: 100%;
     padding: 30px 5%;
-
 
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-
-    box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
 
-
 .rodape-logo h2 {
     font-size: 22px;
-    margin: 0 0 8px;
+    margin-bottom: 8px;
 }
-
 
 .rodape-logo p {
     font-size: 14px;
-    margin: 0;
 }
-
 
 .rodape-info {
     text-align: center;
     font-size: 14px;
 }
 
-
 .rodape-info p {
     margin: 5px;
 }
-
 
 .rodape-direitos {
     font-size: 12px;
     text-align: right;
 }
 
+/* ===== TABLETS ===== */
 
-/* ===== RESPONSIVIDADE ===== */
-
-
-@media (max-width: 850px) {
-
+@media (max-width: 900px) {
 
     .navbar {
         flex-direction: column;
-        gap: 20px;
+        gap: 15px;
     }
 
-
     .navbar nav {
-        flex-wrap: wrap;
         justify-content: center;
     }
 
+    .grid-pokemon {
+        grid-template-columns: repeat(2, 260px);
+    }
+}
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px 10px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .navbar nav a {
+        font-size: 14px;
+        padding: 9px 11px;
+    }
+
+    .banner {
+        text-align: center;
+        justify-content: center;
+        padding: 30px 20px;
+    }
+
+    .banner-imagem {
+        display: none;
+    }
+
+    .banner-texto h1 {
+        font-size: 30px;
+    }
+
+    .grid-pokemon {
+        grid-template-columns: 260px;
+    }
 
     .rodape {
         flex-direction: column;
-        gap: 20px;
         text-align: center;
+        gap: 15px;
     }
-
 
     .rodape-direitos {
         text-align: center;
     }
-
-
 }
-
-
-@media (max-width: 480px) {
-
-
-    .navbar nav {
-        gap: 5px;
-    }
-
-
-    .navbar nav a {
-        font-size: 14px;
-        padding: 10px;
-    }
-
-
-    .logo h2 {
-        font-size: 23px;
-    }
-
-
-}
-
-
-/*tablet */
-@media (max-width: 900px) {
-    .pokemon-grid {
-        grid-template-columns: repeat(2, 260px);
-    }
-
-
-    .banner-imagem img {
-        width: 190px;
-    }
-/*celulares*/
-    @media (max-width: 650px) {
-      .navbar {
-       justify-content: center;
-      }
-
-
-      nav {
-        justify-content: center;
-      }
-
-
-      .banner {
-        flex-direction: column;
-        text-align: center;
-      }
-
-
-      .banner h1 {
-        font-size: 30px;
-      }
-
-
-      .pokemon-grid {
-        grid-template-columns: 260px;
-      }
-    }}
