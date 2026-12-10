@@ -11,4 +11,18 @@ cards.forEach(card => {
     });
 });
 
+// ===== NAVEGAÇÃO ATIVA =====
+const links = document.querySelectorAll(".navbar nav a");
+
+links.forEach(link => {
+    link.addEventListener("click", () => {
+        links.forEach(item => {
+            item.classList.remove("ativo");
+        });
+
+
+        link.classList.add("ativo");
+    });
+});
+
 
