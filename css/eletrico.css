@@ -431,3 +431,95 @@ body {
 }
 
 
+/* ===== RESPONSIVIDADE ===== */
+
+
+@media (max-width: 850px) {
+
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+
+    .rodape {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+
+    .rodape-direitos {
+        text-align: center;
+    }
+
+
+}
+
+
+@media (max-width: 480px) {
+
+
+    .navbar nav {
+        gap: 5px;
+    }
+
+
+    .navbar nav a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+
+    .logo h2 {
+        font-size: 23px;
+    }
+
+
+}
+
+
+/*tablet */
+@media (max-width: 900px) {
+    .pokemon-grid {
+        grid-template-columns: repeat(2, 260px);
+    }
+
+
+    .banner-imagem img {
+        width: 190px;
+    }
+/*celulares*/
+    @media (max-width: 650px) {
+      .navbar {
+       justify-content: center;
+      }
+
+
+      nav {
+        justify-content: center;
+      }
+
+
+      .banner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+
+      .banner h1 {
+        font-size: 30px;
+      }
+
+
+      .pokemon-grid {
+        grid-template-columns: 260px;
+      }
+    }}
