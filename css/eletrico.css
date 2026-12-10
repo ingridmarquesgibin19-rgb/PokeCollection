@@ -62,3 +62,136 @@ body {
     font-weight: bold;
     margin: 0;
 }
+
+/* LOGO */
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 25px;
+}
+
+
+.logo h2 {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* MENU */
+
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.navbar nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+
+
+    padding: 12px 18px;
+    border-radius: 10px;
+
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+
+.navbar nav a:hover {
+    background-color: #344563;
+}
+
+
+/* PÁGINA ATUAL */
+
+
+.navbar nav a.ativo {
+    background-color: #344563;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+/* BANNER */
+
+
+.banner {
+    min-height: 330px;
+    background: linear-gradient(
+        120deg,
+        #FFF8D9,
+        #FBE9A9
+    );
+    border-bottom: 2px solid #EBCB42;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 35px 8%;
+    gap: 25px;
+}
+
+
+
+
+.banner-texto {
+    max-width: 600px;
+}
+
+
+
+.subtitulo {
+    color: #EBCB42;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+
+
+.banner h1 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 36px;
+    margin: 15px 0;
+    color: #202B43;
+}
+
+
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}    
+
+
+.banner-imagem img {
+    width: 240px;
+    max-width: 100%;
+   
+}
