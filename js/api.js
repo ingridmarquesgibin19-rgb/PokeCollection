@@ -1,4 +1,6 @@
+
 // ===== EFEITO NOS CARDS =====
+
 const cards = document.querySelectorAll(".card");
 
 cards.forEach(card => {
@@ -11,7 +13,9 @@ cards.forEach(card => {
     });
 });
 
+
 // ===== NAVEGAÇÃO ATIVA =====
+
 const links = document.querySelectorAll(".navbar nav a");
 
 links.forEach(link => {
@@ -20,18 +24,16 @@ links.forEach(link => {
             item.classList.remove("ativo");
         });
 
-
         link.classList.add("ativo");
     });
 });
 
 
-
 // ===== ANIMAÇÃO AO ROLAR A PÁGINA =====
+
 const secoes = document.querySelectorAll(
     ".banner, .colecoes, .sobre-api"
 );
-
 
 const observador = new IntersectionObserver((entradas) => {
     entradas.forEach(entrada => {
@@ -43,10 +45,6 @@ const observador = new IntersectionObserver((entradas) => {
     threshold: 0.15
 });
 
-
 secoes.forEach(secao => {
     observador.observe(secao);
 });
-
-
-
