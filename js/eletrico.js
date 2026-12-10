@@ -19,7 +19,6 @@ const nomesTipos = {
 async function buscarPokemon() {
     try {
 
-
         // BUSCAR O TIPO ELÉTRICO NA API
 
 
@@ -27,18 +26,12 @@ async function buscarPokemon() {
             "https://pokeapi.co/api/v2/type/electric"
         );
 
-
         if (!resposta.ok) {
             throw new Error("Não foi possível acessar a API.");
         }
 
-
         const dados = await resposta.json();
 
-
-
-
-        // SELECIONAR OS SEIS PRIMEIROS POKÉMON
 
 
         const pokemonSelecionados = dados.pokemon.slice(0, 6);

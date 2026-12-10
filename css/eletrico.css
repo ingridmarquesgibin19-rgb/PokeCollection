@@ -487,6 +487,7 @@ body {
 
 
 /*tablet */
+
 @media (max-width: 900px) {
     .pokemon-grid {
         grid-template-columns: repeat(2, 260px);
@@ -496,28 +497,27 @@ body {
     .banner-imagem img {
         width: 190px;
     }
+
+
 /*celulares*/
+
     @media (max-width: 650px) {
       .navbar {
        justify-content: center;
       }
 
-
       nav {
         justify-content: center;
       }
-
 
       .banner {
         flex-direction: column;
         text-align: center;
       }
 
-
       .banner h1 {
         font-size: 30px;
       }
-
 
       .pokemon-grid {
         grid-template-columns: 260px;
