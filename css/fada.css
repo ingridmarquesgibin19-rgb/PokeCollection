@@ -354,6 +354,28 @@ body {
     text-align: right;
 }
 
+/* ===== TABLETS ===== */
+
+
+@media (max-width: 900px) {
+
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+
+    .navbar nav {
+        justify-content: center;
+    }
+
+
+    .grid-pokemon {
+        grid-template-columns: repeat(2, 260px);
+    }
+}
+
 
 
 
