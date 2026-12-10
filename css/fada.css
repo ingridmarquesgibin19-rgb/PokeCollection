@@ -233,6 +233,17 @@ body {
     color: #777777;
 }
 
+/* IMAGEM DO POKÉMON */
+
+
+.card img {
+    width: 170px;
+    height: 155px;
+    object-fit: contain;
+    margin: 8px auto;
+    display: block;
+}
+
 
 
 
