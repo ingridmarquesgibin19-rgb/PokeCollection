@@ -24,8 +24,6 @@ const pokemonAgua = [
 ];
 
 
-
-
 // função para buscar os dados do pokemon na API
 
 
@@ -136,12 +134,6 @@ function criarCarta(pokemon) {
                 <section class="info">
                     <strong>HP</strong>
                     ${hp}
-                </section>
-
-
-                <section class="info">
-                    <strong>TIPO</strong>
-                    ÁGUA
                 </section>
 
 

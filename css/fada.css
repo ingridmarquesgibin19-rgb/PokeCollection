@@ -319,6 +319,13 @@ body {
     font-weight: bold;
 }
 
+.quantidade {
+    text-align: center;
+    color:#713E8C;
+    font-size: 15px;
+    margin: 20px auto;
+}
+
 /* MENSAGENS */
 
 
