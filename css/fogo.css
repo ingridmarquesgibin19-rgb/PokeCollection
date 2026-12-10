@@ -1,0 +1,424 @@
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #202B43;
+}
+
+
+/* ===== CABEÇALHO ===== */
+
+
+.navbar {
+    background-color: #202B43;
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 5%;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.logo-img {
+    background-color: #FFFFFF;
+    color: #202B43;
+    width: 42px;
+    height: 42px;
+    border-radius: 5px;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.logo h2 {
+    color: #FFFFFF;
+    font-family: Arial Black, Arial, sans-serif;
+    font-size: 22px;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    background-color: #3B4C6B;
+}
+
+
+nav a.ativo {
+    background-color: #3B4C6B;
+    color: #FFFFFF;
+}
+
+/* ===== BANNER ===== */
+
+
+.banner {
+    background-color: #FFF0DF;
+    min-height: 190px;
+    padding: 40px 8%;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    border-bottom: 1px solid #e9b27e;
+}
+
+
+.banner-texto {
+    max-width: 650px;
+}
+
+
+.marca {
+    color: #B96B2D;
+    font-size: 11px;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+
+.banner h1 {
+    font-family: Arial Black, Arial, sans-serif;
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #202B43;
+}
+
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444444;
+}
+
+
+.banner-imagem img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+
+
+
+/* ===== CONTEÚDO ===== */
+
+
+.conteudo {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+
+.conteudo h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 32px;
+    color: #202B43;
+}
+
+
+.quantidade {
+    text-align: center;
+    color: #B96B2D;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+
+.mensagem {
+    text-align: center;
+    color: #B96B2D;
+    font-size: 16px;
+    margin: 20px;
+}
+
+
+/* ===== GRID DOS CARDS ===== */
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    justify-content: center;
+    gap: 24px;
+}
+
+
+
+
+/* ===== CARD POKÉMON ===== */
+
+
+.card-pokemon {
+    background-color: #FFFFFF;
+    border: 2px solid #E9A36B;
+    border-radius: 14px;
+
+
+    width: 260px;
+    min-height: 380px;
+
+
+    padding: 12px;
+
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+
+    text-align: center;
+
+
+    transition: 0.3s;
+}
+
+
+.card-pokemon:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(190, 105, 42, 0.18);
+}
+
+
+/* NÚMERO */
+
+
+.numero {
+    display: block;
+    text-align: left;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    color: #B96B2D;
+    font-weight: bold;
+}
+
+
+
+
+/* NOME */
+
+
+.card-pokemon h3 {
+    font-size: 20px;
+    margin: 8px 0;
+    color: #202B43;
+}
+
+
+
+
+/* IMAGEM */
+
+
+.card-pokemon img {
+    width: 170px;
+    height: 160px;
+    object-fit: contain;
+}
+
+
+
+
+/* TIPOS */
+
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0 15px;
+    flex-wrap: wrap;
+}
+
+
+.badge {
+    background-color: #ffe1c2;
+    color: #984C19;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+
+
+/* INFORMAÇÕES */
+
+
+.informacoes {
+    background-color: transparent;
+    border-radius: 0;
+    padding: 15px 10px 10px;
+    margin-top: 12px;
+
+
+    /* LINHA LILÁS ACIMA DAS INFORMAÇÕES */
+    border-top: 1px solid #E5D5E9;
+}
+
+
+.informacoes p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    margin: 8px 0;
+    color: #333333;
+}
+
+
+
+/* ===== RODAPÉ ===== */
+
+
+.rodape {
+    background-color: #202B43;
+    color: #FFFFFF;
+
+
+    width: 100%;
+    padding: 30px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.rodape-logo h2 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+
+.rodape-logo p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+.rodape-info {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+.rodape-info p {
+    margin: 5px;
+}
+
+
+.rodape-direitos {
+    font-size: 12px;
+    text-align: right;
+}
+
+
+
+
+/* ===== RESPONSIVIDADE ===== */
+
+
+@media (max-width: 900px) {
+
+
+    .cards {
+        grid-template-columns: repeat(2, 260px);
+    }
+
+
+}
+
+
+@media (max-width: 600px) {
+
+
+    .navbar {
+        flex-direction: column;
+    }
+
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+
+    .cards {
+        grid-template-columns: 260px;
+    }
+
+
+    .conteudo {
+        padding: 20px 10px;
+    }
+
+
+}
+
+
+
+
