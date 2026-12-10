@@ -11,3 +11,18 @@ const pokemonsFada = [
     "togetic"
 ];
 
+// Busca os dados de cada Pokémon
+async function buscarPokemon(nome) {
+    const resposta = await fetch(
+        `https://pokeapi.co/api/v2/pokemon/${nome}`
+    );
+
+
+    if (!resposta.ok) {
+        throw new Error("Não foi possível buscar os Pokémon.");
+    }
+
+
+    return await resposta.json();
+}
+
