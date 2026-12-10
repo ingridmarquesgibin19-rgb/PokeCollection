@@ -1,0 +1,64 @@
+/* ===== CABEÇALHO ===== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+body {
+    background-color: #F5F4EF;
+    font-family: Arial, sans-serif;
+    color: #303642;
+}
+
+
+.navbar {
+    background-color: #202B43;
+    width: 100%;
+    min-height: 95px;
+    padding: 15px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    box-sizing: border-box;
+}
+
+
+/* LOGO */
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 25px;
+}
+
+
+.logo h2 {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
