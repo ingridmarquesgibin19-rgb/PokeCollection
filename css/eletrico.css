@@ -172,8 +172,6 @@ body {
 }
 
 
-
-
 .banner h1 {
     font-family: "Arial Black", Arial, sans-serif;
     font-size: 36px;
@@ -195,3 +193,31 @@ body {
     max-width: 100%;
    
 }
+
+
+
+/* ===== COLEÇÃO ===== */
+
+
+.colecao {
+    max-width: 1200px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+
+.titulo-colecao {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.titulo-colecao h2 {
+    color: #202B43;
+    font-size: 28px;
+    margin-bottom: 10px;
+    padding-left: 12px;
+    align-items: center;
+}
+
+
