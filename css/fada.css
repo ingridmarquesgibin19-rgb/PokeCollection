@@ -294,6 +294,20 @@ body {
     font-weight: bold;
 }
 
+/* MENSAGENS */
+
+
+#mensagem {
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}
+
+
+#mensagem.erro {
+    color: #B32645;
+}
+
 
 
 
