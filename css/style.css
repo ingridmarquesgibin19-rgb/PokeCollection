@@ -281,3 +281,80 @@ img {
 .card.agua { border-color: #56A9E0;}
 .card.fada {border-color: #C49ABF;}
 .card.eletrico {border-color: #E5C44D;}
+
+
+/* ===== SOBRE O PROJETO ===== */
+.sobre-api {
+    width: 100%;
+    min-height: 380px;
+    background-color: #64748B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 55px 8%;
+    margin-top: 50px;
+    overflow: hidden;
+}
+
+
+/* TEXTO À ESQUERDA */
+.sobre-conteudo {
+    width: 67%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.sobre-subtitulo {
+    color: #D9F2FC;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.sobre-conteudo h2 {
+    color: #FFFFFF;
+    font-size: 42px;
+    margin-bottom: 22px;
+}
+
+.sobre-conteudo p {
+    color: #F1F5F9;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin-bottom: 25px;
+}
+
+.sobre-botao {
+    display: inline-block;
+    background-color: #202B43;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border: 1px solid #B9C8DA;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.sobre-botao:hover { background-color: #2196D2; }
+
+
+/* IMAGEM À DIREITA */
+.sobre-imagem {
+    width: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre-imagem img {
+    width: 120%;
+    max-width: 480px;
+    height: 300px;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.45));
+}
