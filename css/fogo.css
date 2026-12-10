@@ -40,23 +40,15 @@ body {
 }
 
 
-.logo-img {
-    background-color: #FFFFFF;
-    color: #202B43;
-    width: 42px;
-    height: 42px;
-    border-radius: 5px;
-
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-
-    font-size: 22px;
-    font-weight: bold;
+.logo img {
+    width: 35px;
+    height: 35px;
+    max-width: 35px;
+    max-height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 25px;
 }
-
 
 .logo h2 {
     color: #FFFFFF;
