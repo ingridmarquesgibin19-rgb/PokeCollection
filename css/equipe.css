@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4ef;
+    color: #202B43;
+}
+
+
+/* CABEÇALHO */
+
+
+header {
+    background: #202B43;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    height: 75px;
+    margin: auto;
+    padding: 0 20px;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+
+.logo img {
+ width: 45px;
+ height: 45px;
+ object-fit: contain;
+ border-radius: 25px;
+}
+
+
+.logo h2 {
+    font-size: 22px;
+}
+
+
+.logo h2 span {
+    color: #000000;
+}
+
+
+.pokeball {
+    font-size: 25px;
+}
+
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+.menu a:hover,
+.menu a.ativo {
+    background: #202B43;
+    color: #ffffff;
+}
+
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
