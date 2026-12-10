@@ -147,3 +147,39 @@ nav a.ativo {
 
 
 
+
+/* ===== CONTEÚDO ===== */
+
+
+.conteudo {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+
+.conteudo h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 32px;
+    color: #202B43;
+}
+
+
+.quantidade {
+    text-align: center;
+    color: #B96B2D;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+
+.mensagem {
+    text-align: center;
+    color: #B96B2D;
+    font-size: 16px;
+    margin: 20px;
+}
+
+
+
