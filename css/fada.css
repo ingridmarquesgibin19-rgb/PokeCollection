@@ -98,6 +98,58 @@ body {
     padding: 10px 14px;
 }
 
+/* ===== BANNER ===== */
+
+
+.banner {
+    min-height: 190px;
+    padding: 30px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    background: linear-gradient(
+        110deg,
+        #F2E5F8,
+        #E6D2F0,
+        #D8B9E8
+    );
+
+
+    border-bottom: 2px solid #C68AD9;
+}
+
+
+.banner-conteudo {
+    max-width: 700px;
+}
+
+
+.subtitulo {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #81519A;
+}
+
+
+.banner-conteudo h1 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 36px;
+    color: #202B43;
+    margin: 12px 0;
+}
+
+
+.banner-conteudo p {
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 550px;
+}
+
 
 
 
