@@ -195,6 +195,34 @@ body {
     gap: 24px;
 }
 
+/* ===== CARDS ===== */
+
+
+.card {
+    width: 260px;
+    height: 380px;
+    background-color: #FFFFFF;
+    border: 2px solid #C68AD9;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+
+
+    box-shadow: 0 4px 12px rgba(91, 49, 112, 0.12);
+
+
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 16px rgba(198, 138, 217, 0.35);
+}
+
+
+
 
 
 
