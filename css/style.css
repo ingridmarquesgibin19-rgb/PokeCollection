@@ -1,0 +1,81 @@
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #202B43;
+    font-family: Arial, sans-serif;
+    color: #303642;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+a {
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ===== CABEÇALHO ===== */
+.navbar {
+    background-color: #202B43;
+    width: 100%;
+    min-height: 95px;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 25px;
+}
+
+
+.logo h2,
+.logo span {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar nav a {
+    color: #FFFFFF;
+    font-size: 17px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    background-color: #344563;
+}
+
+.navbar nav a.ativo {
+    background-color: #344563;
+    font-weight: bold;
+}
+
