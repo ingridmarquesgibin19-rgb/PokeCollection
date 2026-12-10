@@ -151,3 +151,133 @@ img {
 .botao:hover {
     background-color: #126B9C;
 }
+
+/* ===== COLEÇÕES ===== */
+.colecoes {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 30px;
+}
+
+.colecoes-titulo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.colecoes h2 {
+    color: #FFFFFF;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.descricao-colecoes {
+    color: #B9C8DA;
+    font-size: 16px;
+}
+
+.colecoes-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%;
+    height: 260px;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 3px solid #B9C8DA;
+    display: flex;
+    align-items: flex-end;
+    background-color: #202B43;
+    box-shadow: 0 10px 0 #101827,
+                0 15px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+
+.card img {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0;
+    opacity: 0.9;
+    transform: none;
+    transition: none;
+}
+
+.card:hover img {
+    transform: none;
+    opacity: 0.9;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(12, 20, 36, 0.95),
+        rgba(12, 20, 36, 0.45) 45%,
+        transparent 100%
+    );
+}
+
+.card-conteudo {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 18px;
+    color: #FFFFFF;
+}
+
+.card-conteudo h3 {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #FFFFFF;
+}
+
+.card-conteudo p {
+    font-size: 13px;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+}
+
+.botao-card {
+    display: inline-block;
+    background-color: #B9C8DA;
+    color: #202B43;
+    padding: 9px 17px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-card:hover {
+    background-color: #FFFFFF;
+    transform: none;
+}
+
+
+/* CORES DAS BORDAS */
+.card.fogo { border-color: #E58B69;}
+.card.agua { border-color: #56A9E0;}
+.card.fada {border-color: #C49ABF;}
+.card.eletrico {border-color: #E5C44D;}
