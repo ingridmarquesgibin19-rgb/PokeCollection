@@ -22,43 +22,30 @@ body {
 
 /* CABEÇALHO */
 
-
 .navbar {
     background-color: #202B43;
-    min-height: 75px;
+    width: 100%;
+    min-height: 95px;
     padding: 15px 5%;
 
 
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+
+
+    box-sizing: border-box;
 }
+
+
+
+/* LOGO */
 
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    color: white;
-}
-
-
-.logo h2 {
-    font-size: 23px;
-    font-family: "Arial Black", Arial, sans-serif;
-}
-
-
-.logo span {
-    color: #ffffff;
-}
-
-
-.logo {
-    display: flex;
-    align-items: center;
+    gap: 12px;
 }
 
 
@@ -66,43 +53,62 @@ body {
     width: 45px;
     height: 45px;
     object-fit: contain;
-    border-radius: 50%;
+    border-radius: 25px;
 }
 
 
-.pokebola {
-    font-size: 30px;
-    color: #56C5F2;
+.logo h2 {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
 }
 
 
-nav {
+/* MENU */
+
+
+.navbar nav {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
+    gap: 15px;
 }
 
 
-nav a {
-    color: white;
+.navbar nav a {
+    color: #FFFFFF;
     text-decoration: none;
-    font-size: 15px;
-    padding: 10px 13px;
-    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+
+
+    padding: 12px 18px;
+    border-radius: 10px;
+
+
     transition: 0.3s;
 }
 
 
-nav a:hover {
-    background-color: #344967;
+/* EFEITO AO PASSAR O MOUSE */
+
+
+.navbar nav a:hover {
+    background-color: #344563;
 }
 
 
-nav a.ativo {
-    background-color: #344967;
+/* PÁGINA ATUAL */
+
+
+.navbar nav a.ativo {
+    background-color: #344563;
     font-weight: bold;
 }
+
+
+
 
 
 /* banner */
