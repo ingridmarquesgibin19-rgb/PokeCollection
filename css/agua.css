@@ -1,4 +1,3 @@
-
 /* ===== CONFIGURAÇÕES GERAIS ===== */
 
 * {
@@ -21,7 +20,8 @@ body {
 
 .navbar {
     background-color: #202B43;
-    min-height: 75px;
+    width: 100%;
+    min-height: 95px;
     padding: 15px 5%;
 
     display: flex;
@@ -31,19 +31,12 @@ body {
     gap: 15px;
 }
 
+/* LOGO */
+
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    color: #FFFFFF;
-}
-
-.logo h2 {
-    font-size: 23px;
-    font-family: "Arial Black", Arial, sans-serif;
-}
-
-.logo span {
+    gap: 12px;
     color: #FFFFFF;
 }
 
@@ -54,6 +47,18 @@ body {
     border-radius: 50%;
 }
 
+.logo h2 {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo span {
+    color: #FFFFFF;
+}
+
 .pokebola {
     font-size: 30px;
     color: #56C5F2;
@@ -61,28 +66,29 @@ body {
 
 /* MENU */
 
-nav {
+.navbar nav {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 15px;
 }
 
-nav a {
+.navbar nav a {
     color: #FFFFFF;
     text-decoration: none;
-    font-size: 15px;
-    padding: 10px 13px;
-    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    padding: 12px 18px;
+    border-radius: 10px;
     transition: 0.3s;
 }
 
-nav a:hover {
-    background-color: #344967;
+.navbar nav a:hover {
+    background-color: #344563;
 }
 
-nav a.ativo {
-    background-color: #344967;
+.navbar nav a.ativo {
+    background-color: #344563;
     font-weight: bold;
 }
 
@@ -148,7 +154,6 @@ nav a.ativo {
     object-fit: contain;
 }
 
-
 /* ===== CONTEÚDO ===== */
 
 .container {
@@ -178,6 +183,7 @@ nav a.ativo {
     font-size: 15px;
     margin-bottom: 15px;
 }
+
 /* ===== MENSAGEM DE CARREGAMENTO ===== */
 
 .mensagem {
@@ -264,7 +270,6 @@ nav a.ativo {
     display: block;
 }
 
-
 /* ===== INFORMAÇÕES ===== */
 
 .informacoes {
@@ -296,6 +301,7 @@ nav a.ativo {
     color: #1687BD;
     font-size: 13px;
 }
+
 /* ===== RODAPÉ ===== */
 
 .rodape {
