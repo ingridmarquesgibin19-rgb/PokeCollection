@@ -185,6 +185,16 @@ body {
     text-align: center;
 }
 
+/* ===== GRID DOS POKÉMON ===== */
+
+
+.grid-pokemon {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    justify-content: center;
+    gap: 24px;
+}
+
 
 
 
