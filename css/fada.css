@@ -273,6 +273,27 @@ body {
     font-weight: bold;
 }
 
+/* INFORMAÇÕES DOS POKÉMON */
+
+
+.informacoes {
+    border-top: 1px solid #E6D2F0;
+    margin-top: 15px;
+    padding-top: 12px;
+
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.informacoes p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
 
 
 
