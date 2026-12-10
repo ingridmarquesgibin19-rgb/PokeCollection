@@ -56,3 +56,28 @@ body {
     white-space: nowrap;
 }
 
+/* MENU */
+
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+.navbar nav a {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+
+
