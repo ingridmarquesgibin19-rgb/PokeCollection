@@ -182,4 +182,49 @@ nav a.ativo {
 }
 
 
+/* ===== GRID DOS CARDS ===== */
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    justify-content: center;
+    gap: 24px;
+}
+
+
+
+
+/* ===== CARD POKÉMON ===== */
+
+
+.card-pokemon {
+    background-color: #FFFFFF;
+    border: 2px solid #E9A36B;
+    border-radius: 14px;
+
+
+    width: 260px;
+    min-height: 380px;
+
+
+    padding: 12px;
+
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+
+    text-align: center;
+
+
+    transition: 0.3s;
+}
+
+
+.card-pokemon:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(190, 105, 42, 0.18);
+}
+
+
 
