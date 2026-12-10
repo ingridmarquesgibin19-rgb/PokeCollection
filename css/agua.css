@@ -1,0 +1,507 @@
+/* CONFIGURAÇÕES GERAIS */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #202B43;
+}
+
+
+/* CABEÇALHO */
+
+
+.navbar {
+    background-color: #202B43;
+    min-height: 75px;
+    padding: 15px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+
+.logo h2 {
+    font-size: 23px;
+    font-family: "Arial Black", Arial, sans-serif;
+}
+
+
+.logo span {
+    color: #ffffff;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+
+.pokebola {
+    font-size: 30px;
+    color: #56C5F2;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px 13px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    background-color: #344967;
+}
+
+
+nav a.ativo {
+    background-color: #344967;
+    font-weight: bold;
+}
+
+
+/* banner */
+
+
+.banner {
+    min-height: 330px;
+
+
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+         #D9F2FC
+    );
+
+
+    border-bottom: 2px solid #2196D2;
+
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+
+    padding: 35px 8%;
+    gap: 25px;
+}
+
+
+.banner-texto {
+    max-width: 600px;
+}
+
+
+.subtitulo {
+    color: #1687BD;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+.banner h1 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 36px;
+    margin: 15px 0;
+    color: #202B43;
+}
+
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+.botao {
+    display: inline-block;
+    background-color: #2196D2;
+    color: white;
+
+
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
+
+
+
+.banner-imagem img {
+    width: 240px;
+    max-width: 100%;
+    filter: drop-shadow(0 8px 10px #2196D255);
+}
+
+
+/* conteudo */
+
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+.titulo-secao h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+
+.titulo-secao p {
+    font-size: 16px;
+    color: #65758A;
+}
+
+
+/* mensagem de carregamento */
+
+
+.mensagem {
+    text-align: center;
+    padding: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1687BD;
+}
+
+
+.mensagem.erro {
+    color: #C0392B;
+}
+
+
+/* grid de cartas */
+
+
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    justify-content: center;
+    gap: 24px;
+}
+
+
+/* cartas pokemon */
+
+
+.carta {
+    width: 260px;
+    height: 380px;
+
+
+    padding: 12px;
+
+
+    background-color: #FFFFFF;
+
+
+    border: 2px solid #2196D2;
+    border-radius: 14px;
+
+
+    box-shadow: 0 5px 15px #202B4320;
+
+
+    text-align: center;
+
+
+    transition: 0.3s;
+}
+
+
+.carta:hover::before {
+    left: 100%;
+}
+
+
+.carta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 16px #202B4325;
+}
+
+
+/* numero */
+
+
+.numero {
+    text-align: left;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 13px;
+    color: #1687BD;
+}
+
+
+/* nome */
+
+
+.carta h3 {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 7px;
+    margin-bottom: 5px;
+}
+
+
+/* imagem */
+
+
+.imagem-pokemon {
+    width: 175px;
+    height: 155px;
+
+
+    object-fit: contain;
+
+
+    margin: 5px auto;
+    display: block;
+}
+
+
+/* tipos */
+
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 8px 0;
+}
+
+
+.badge {
+    background-color: #2196D2;
+    color: white;
+
+
+    font-size: 11px;
+    font-weight: bold;
+
+
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+
+/* informaçoes */
+
+
+.informacoes {
+    border-top: 1px solid #B9DDEB;
+
+
+    margin-top: 10px;
+    padding-top: 10px;
+
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+.info {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: #202B43;
+    padding: 5px;
+}
+
+
+.info strong {
+    display: block;
+    color: #1687BD;
+    margin-bottom: 4px;
+}
+
+
+/* rodapé */
+
+
+
+
+
+
+.rodape {
+    background-color: #202B43;
+    color: #FFFFFF;
+
+
+
+
+    width: 100%;
+    padding: 30px 5%;
+
+
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+.rodape-logo h2 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+
+
+
+.rodape-logo p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+
+
+.rodape-info {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+
+
+.rodape-info p {
+    margin: 5px;
+}
+
+
+
+
+.rodape-direitos {
+    font-size: 12px;
+    text-align: right;
+}
+
+
+/* tablets */
+
+
+@media (max-width: 900px) {
+
+
+    .pokemon-grid {
+        grid-template-columns: repeat(2, 260px);
+    }
+
+
+    .banner-imagem img {
+        width: 190px;
+    }
+
+
+
+
+
+
+/* celulares */
+
+
+@media (max-width: 650px) {
+
+
+    .navbar {
+        justify-content: center;
+    }
+
+
+    nav {
+        justify-content: center;
+    }
+
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+
+    .pokemon-grid {
+        grid-template-columns: 260px;
+    }
+
+
+}
+}

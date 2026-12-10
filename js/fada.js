@@ -1,7 +1,6 @@
 const listaPokemon = document.getElementById("lista-pokemon");
 const mensagem = document.getElementById("mensagem");
 
-
 // Pokémon escolhidos para a coleção Fada
 const pokemonsFada = [
     "clefairy",
@@ -11,7 +10,6 @@ const pokemonsFada = [
     "sylveon",
     "togetic"
 ];
-
 
 // Busca os dados de cada Pokémon
 async function buscarPokemon(nome) {
@@ -27,7 +25,6 @@ async function buscarPokemon(nome) {
 
     return await resposta.json();
 }
-
 
 // Mostra os Pokémon na tela
 function mostrarPokemon(poke) {
@@ -87,7 +84,6 @@ function mostrarPokemon(poke) {
     listaPokemon.appendChild(card);
 }
 
-
 // Carrega todos os Pokémon
 async function carregarPokemon() {
 
@@ -128,8 +124,6 @@ async function carregarPokemon() {
     }
 }
 
-
 // Inicia o carregamento
 carregarPokemon();
-
 

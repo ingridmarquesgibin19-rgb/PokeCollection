@@ -11,7 +11,6 @@ body {
     color: #202B43;
 }
 
-
 /* ===== CABEÇALHO ===== */
 
 
@@ -27,7 +26,6 @@ body {
     align-items: center;
     gap: 20px;
 }
-
 
 /* LOGO */
 
@@ -58,7 +56,6 @@ body {
     white-space: nowrap;
 }
 
-
 /* MENU */
 
 
@@ -82,7 +79,6 @@ body {
     transition: 0.3s;
 }
 
-
 /* EFEITO AO PASSAR O MOUSE */
 
 
@@ -90,7 +86,6 @@ body {
     background-color: #46536F;
     color: #FFFFFF;
 }
-
 
 /* PÁGINA SELECIONADA */
 
@@ -102,7 +97,6 @@ body {
     border-radius: 10px;
     padding: 10px 14px;
 }
-
 
 /* ===== BANNER ===== */
 
@@ -156,7 +150,6 @@ body {
     max-width: 550px;
 }
 
-
 /* IMAGEM DO POKÉMON NO BANNER */
 
 
@@ -175,7 +168,6 @@ body {
     object-fit: contain;
 }
 
-
 /* ===== CONTEÚDO PRINCIPAL ===== */
 
 
@@ -193,7 +185,6 @@ body {
     text-align: center;
 }
 
-
 /* ===== GRID DOS POKÉMON ===== */
 
 
@@ -203,7 +194,6 @@ body {
     justify-content: center;
     gap: 24px;
 }
-
 
 /* ===== CARDS ===== */
 
@@ -243,7 +233,6 @@ body {
     color: #777777;
 }
 
-
 /* IMAGEM DO POKÉMON */
 
 
@@ -255,7 +244,6 @@ body {
     display: block;
 }
 
-
 /* NOME DO POKÉMON */
 
 
@@ -265,9 +253,7 @@ body {
     color: #202B43;
 }
 
-
 /* TIPOS */
-
 
 .badges {
     display: flex;
@@ -286,7 +272,6 @@ body {
     font-size: 12px;
     font-weight: bold;
 }
-
 
 /* INFORMAÇÕES DOS POKÉMON */
 
@@ -309,7 +294,6 @@ body {
     font-weight: bold;
 }
 
-
 /* MENSAGENS */
 
 
@@ -323,7 +307,6 @@ body {
 #mensagem.erro {
     color: #B32645;
 }
-
 
 /* ===== RODAPÉ ===== */
 
@@ -371,7 +354,6 @@ body {
     text-align: right;
 }
 
-
 /* ===== TABLETS ===== */
 
 
@@ -393,7 +375,6 @@ body {
         grid-template-columns: repeat(2, 260px);
     }
 }
-
 
 /* ===== CELULARES ===== */
 
@@ -451,3 +432,10 @@ body {
         text-align: center;
     }
 }
+
+
+
+
+
+
+
