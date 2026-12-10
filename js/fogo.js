@@ -14,4 +14,36 @@ const quantidade = document.querySelector("#quantidade");
 
 
 
+// ===== FUNÇÃO PARA TRADUZIR OS TIPOS =====
+
+
+function traduzirTipo(tipo) {
+
+
+    const tipos = {
+        fire: "Fogo",
+        flying: "Voador",
+        normal: "Normal",
+        ground: "Terra",
+        rock: "Pedra",
+        fighting: "Lutador",
+        poison: "Veneno",
+        bug: "Inseto",
+        ghost: "Fantasma",
+        steel: "Aço",
+        electric: "Elétrico",
+        water: "Água",
+        grass: "Planta",
+        ice: "Gelo",
+        psychic: "Psíquico",
+        dragon: "Dragão",
+        dark: "Sombrio",
+        fairy: "Fada"
+    };
+
+
+    return tipos[tipo] || tipo;
+}
+
+
 
