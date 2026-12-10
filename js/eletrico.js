@@ -18,10 +18,6 @@ const nomesTipos = {
 
 async function buscarPokemon() {
     try {
-
-        // BUSCAR O TIPO ELÉTRICO NA API
-
-
         const resposta = await fetch(
             "https://pokeapi.co/api/v2/type/electric"
         );
@@ -31,8 +27,6 @@ async function buscarPokemon() {
         }
 
         const dados = await resposta.json();
-
-
 
         const pokemonSelecionados = dados.pokemon.slice(0, 6);
 
@@ -66,73 +60,31 @@ async function buscarPokemon() {
 
 
 
-
-        // MOSTRAR OS SEIS CARDS
-
-
         detalhesPokemon.forEach((pokemon) => {
-
-
             criarCard(pokemon);
-
-
         });
 
-
-
-
         carregando.style.display = "none";
-
-
     }
-
-
     catch (error) {
-
-
         carregando.style.display = "none";
-
-
         erro.textContent =
             "Não foi possível carregar os Pokémon. Verifique sua conexão com a internet e tente novamente.";
-
-
         console.log(error);
-
-
     }
 
-
 }
-
-
 
 
 // CRIAR OS CARDS
 
 
 function criarCard(pokemon) {
-
-
-    // NOME EM LETRAS MAIÚSCULAS
-
-
     const nome = pokemon.name.toUpperCase();
-
-
-
-
-    // NÚMERO DO POKÉMON
-
 
     const numero = pokemon.id.toString().padStart(3, "0");
 
-
-
-
-    // IMAGEM OFICIAL
-
-
+    
     const imagem =
         pokemon.sprites.other["official-artwork"].front_default
         || pokemon.sprites.front_default;
