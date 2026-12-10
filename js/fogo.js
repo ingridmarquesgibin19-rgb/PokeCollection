@@ -94,5 +94,66 @@ async function buscarPokemon() {
 
         );
 
+         // Limpa a mensagem de carregamento
+        mensagem.textContent = "";
 
+
+        quantidade.textContent =
+            `${pokemons.length} Pokémon encontrados na coleção!`;
+
+
+        // Cria os cards
+        pokemons.forEach(pokemon => {
+
+
+            // Nome em letras maiúsculas
+            const nome = pokemon.name.toUpperCase();
+
+
+            // Número de identificação
+            const numero = String(pokemon.id).padStart(3, "0");
+
+
+            // Imagem oficial
+            const imagem =
+                pokemon.sprites.other["official-artwork"].front_default;
+
+
+        
+
+            // Conversão da altura
+            const altura = pokemon.height / 10;
+
+
+            // Conversão do peso
+            const peso = pokemon.weight / 10;
+
+
+            // Busca o HP
+            const hp = pokemon.stats.find(
+
+
+                atributo => atributo.stat.name === "hp"
+
+
+            ).base_stat;
+
+
+            // Busca os tipos
+            const tipos = pokemon.types.map(
+
+
+                item => traduzirTipo(item.type.name)
+
+
+            );
+
+
+            // Criação do elemento
+            const card = document.createElement("article");
+
+
+            card.classList.add("card-pokemon");
+        )
+    
 
