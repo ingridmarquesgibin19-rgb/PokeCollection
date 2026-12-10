@@ -16,14 +16,7 @@ const nomesTipos = {
 };
 
 
-
-
-// BUSCAR OS POKÉMON ELÉTRICOS
-
-
 async function buscarPokemon() {
-
-
     try {
 
 
@@ -249,23 +242,10 @@ function criarCard(pokemon) {
                     <span>HP</span>
                     <strong>${hp}</strong>
                 </div>
-
-
             </div>
-
-
         </div>
-
-
     `;
-
-
 }
-
-
-
-
-// EXECUTAR A BUSCA
 
 
 buscarPokemon();
