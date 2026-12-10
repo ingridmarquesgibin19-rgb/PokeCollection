@@ -87,6 +87,17 @@ body {
     color: #FFFFFF;
 }
 
+/* PÁGINA SELECIONADA */
+
+
+.navbar nav a.ativo {
+    background-color: #46536F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
 
 
 
