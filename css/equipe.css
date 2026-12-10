@@ -438,3 +438,83 @@ header {
 
 
 
+/* RESPONSIVIDADE */
+
+
+@media (max-width: 850px) {
+
+
+    .equipe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .banner {
+        padding: 40px 5%;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+
+    .menu-btn {
+        display: block;
+    }
+
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+
+
+        background: #202B43;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+
+    .menu.ativo {
+        display: flex;
+    }
+
+
+    .menu a {
+        display: block;
+    }
+
+
+    .banner {
+        text-align: center;
+        flex-direction: column;
+    }
+
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+
+    .banner-imagem img {
+        width: 170px;
+    }
+
+
+    .equipe {
+        grid-template-columns: 1fr;
+    }
+
+
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .sobre-texto h2 {
+        font-size: 23px;
+    }
+}
