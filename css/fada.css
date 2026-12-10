@@ -244,6 +244,15 @@ body {
     display: block;
 }
 
+/* NOME DO POKÉMON */
+
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #202B43;
+}
+
 
 
 
