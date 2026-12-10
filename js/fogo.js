@@ -75,4 +75,24 @@ async function buscarPokemon() {
     }}
 
 
+    // Verifica se ocorreu algum erro
+        if (respostas.some(resposta => !resposta.ok)) {
+
+
+            throw new Error("Erro ao buscar Pokémon.");
+
+
+        }
+
+
+        // Transforma as respostas em JSON
+        const pokemons = await Promise.all(
+
+
+            respostas.map(resposta => resposta.json())
+
+
+        );
+
+
 
