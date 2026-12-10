@@ -367,5 +367,58 @@ nav a.ativo {
 
 
 
+/* ===== RESPONSIVIDADE ===== */
+
+
+@media (max-width: 900px) {
+
+
+    .cards {
+        grid-template-columns: repeat(2, 260px);
+    }
+
+
+}
+
+
+@media (max-width: 600px) {
+
+
+    .navbar {
+        flex-direction: column;
+    }
+
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+
+    .cards {
+        grid-template-columns: 260px;
+    }
+
+
+    .conteudo {
+        padding: 20px 10px;
+    }
+
+
+}
+
+
 
 
