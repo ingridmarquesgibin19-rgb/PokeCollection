@@ -10,3 +10,19 @@ body {
     background-color: #FFFFFF;
     color: #202B43;
 }
+
+/* ===== CABEÇALHO ===== */
+
+
+.navbar {
+    background-color: #202B43;
+    width: 100%;
+    min-height: 95px;
+    padding: 15px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
