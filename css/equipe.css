@@ -102,3 +102,67 @@ header {
     font-size: 28px;
     cursor: pointer;
 }
+
+
+/* BANNER */
+
+
+.banner {
+    min-height: 350px;
+    background: linear-gradient(120deg, #f5f4ef, #f5f4ef);
+    color: rgb(12, 1, 59);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 10%;
+    overflow: hidden;
+    border-bottom: 2px solid #202b43;
+}
+
+
+.banner-conteudo {
+    max-width: 650px;
+}
+
+
+.subtitulo {
+    color: #303642;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+
+.banner h1 {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+
+.banner h1 span {
+    color: #202b43;
+}
+
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #000000;
+}
+
+
+
+
+.banner-imagem img {
+    width: 230px;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+    animation: flutuar 3s infinite ease-in-out;
+}
+
+
+
+
+
+
