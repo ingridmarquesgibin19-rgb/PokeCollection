@@ -308,6 +308,52 @@ body {
     color: #B32645;
 }
 
+/* ===== RODAPÉ ===== */
+
+
+.rodape {
+    background-color: #202B43;
+    color: #FFFFFF;
+    width: 100%;
+    padding: 30px 5%;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    font-family: Arial, sans-serif;
+}
+
+
+.rodape-logo h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+
+.rodape-logo p {
+    font-size: 14px;
+}
+
+
+.rodape-info {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+.rodape-info p {
+    margin: 5px;
+}
+
+
+.rodape-direitos {
+    font-size: 12px;
+    text-align: right;
+}
+
 
 
 
