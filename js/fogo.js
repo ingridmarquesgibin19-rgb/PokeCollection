@@ -45,5 +45,34 @@ function traduzirTipo(tipo) {
     return tipos[tipo] || tipo;
 }
 
+// ===== BUSCAR POKÉMON NA API =====
+
+
+async function buscarPokemon() {
+
+
+    try {
+
+
+        mensagem.textContent = "Carregando Pokémon...";
+
+
+        // Realiza seis consultas ao mesmo tempo
+        const respostas = await Promise.all(
+
+
+            pokemonIds.map(id =>
+
+
+                fetch(`https://pokeapi.co/api/v2/pokemon/${id}`)
+
+
+            )
+
+
+        );
+
+    }}
+
 
 
