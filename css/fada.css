@@ -255,13 +255,24 @@ body {
 
 /* TIPOS */
 
-
 .badges {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 5px;
 }
+
+
+.badge {
+    background-color: #EAD7F2;
+    color: #713E8C;
+    border: 1px solid #C68AD9;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
 
 
 
