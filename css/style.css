@@ -358,3 +358,46 @@ img {
     object-fit: contain;
     filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.45));
 }
+
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background-color: #202B43;
+    color: #FFFFFF;
+    width: 100%;
+    padding: 30px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.rodape-logo h2 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+
+.rodape-logo p {
+    font-size: 14px;
+    margin: 0;
+}
+
+
+.rodape-info {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+.rodape-info p {
+    margin: 5px;
+}
+
+
+.rodape-direitos {
+    font-size: 12px;
+    text-align: right;
+}
+
