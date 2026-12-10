@@ -227,4 +227,92 @@ nav a.ativo {
 }
 
 
+/* NÚMERO */
+
+
+.numero {
+    display: block;
+    text-align: left;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    color: #B96B2D;
+    font-weight: bold;
+}
+
+
+
+
+/* NOME */
+
+
+.card-pokemon h3 {
+    font-size: 20px;
+    margin: 8px 0;
+    color: #202B43;
+}
+
+
+
+
+/* IMAGEM */
+
+
+.card-pokemon img {
+    width: 170px;
+    height: 160px;
+    object-fit: contain;
+}
+
+
+
+
+/* TIPOS */
+
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 8px 0 15px;
+    flex-wrap: wrap;
+}
+
+
+.badge {
+    background-color: #ffe1c2;
+    color: #984C19;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+
+
+/* INFORMAÇÕES */
+
+
+.informacoes {
+    background-color: transparent;
+    border-radius: 0;
+    padding: 15px 10px 10px;
+    margin-top: 12px;
+
+
+    /* LINHA LILÁS ACIMA DAS INFORMAÇÕES */
+    border-top: 1px solid #E5D5E9;
+}
+
+
+.informacoes p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    margin: 8px 0;
+    color: #333333;
+}
+
+
+
+
 
