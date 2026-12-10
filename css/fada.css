@@ -376,6 +376,63 @@ body {
     }
 }
 
+/* ===== CELULARES ===== */
+
+
+@media (max-width: 600px) {
+
+
+    .navbar {
+        padding: 20px 10px;
+    }
+
+
+    .navbar nav {
+        justify-content: center;
+        gap: 5px;
+    }
+
+
+    .navbar nav a {
+        font-size: 14px;
+        padding: 9px 11px;
+    }
+
+
+    .banner {
+        text-align: center;
+        justify-content: center;
+        padding: 30px 20px;
+    }
+
+
+    .banner-decoracao {
+        display: none;
+    }
+
+
+    .banner-conteudo h1 {
+        font-size: 30px;
+    }
+
+
+    .grid-pokemon {
+        grid-template-columns: 260px;
+    }
+
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+
+    .rodape-direitos {
+        text-align: center;
+    }
+}
+
 
 
 
