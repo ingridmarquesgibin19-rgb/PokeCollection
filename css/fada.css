@@ -222,6 +222,16 @@ body {
 }
 
 
+/* NÚMERO DO POKÉMON */
+
+
+.numero {
+    text-align: left;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    color: #777777;
+}
 
 
 
