@@ -84,3 +84,43 @@ function mostrarPokemon(poke) {
     listaPokemon.appendChild(card);
 }
 
+// Carrega todos os Pokémon
+async function carregarPokemon() {
+
+
+    try {
+
+
+        mensagem.textContent = "Carregando Pokémon...";
+
+
+        const resultados = await Promise.all(
+            pokemonsFada.map(nome => buscarPokemon(nome))
+        );
+
+
+        listaPokemon.innerHTML = "";
+
+
+        resultados.forEach(poke => {
+            mostrarPokemon(poke);
+        });
+
+
+        mensagem.textContent = "";
+
+
+    } catch (erro) {
+
+
+        mensagem.textContent =
+            "Não foi possível carregar os Pokémon. Verifique sua conexão.";
+
+
+        mensagem.classList.add("erro");
+
+
+        console.error(erro);
+    }
+}
+
