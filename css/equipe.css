@@ -162,6 +162,42 @@ header {
 }
 
 
+/* CONTEÚDO */
+
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 40px;
+      color: #202b43;
+}
+
+
+
+
+.titulo-secao h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+
+.titulo-secao h2 span {
+    color: #3d013b;
+    font-size: inherit;
+    letter-spacing: 0;
+}
+
+
+.titulo-secao p {
+    color: #64748B;
+    font-size: 16px;
+}
 
 
 
