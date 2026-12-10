@@ -79,5 +79,14 @@ body {
     transition: 0.3s;
 }
 
+/* EFEITO AO PASSAR O MOUSE */
+
+
+.navbar nav a:hover {
+    background-color: #46536F;
+    color: #FFFFFF;
+}
+
+
 
 
