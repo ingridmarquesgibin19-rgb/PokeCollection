@@ -221,3 +221,161 @@ body {
 }
 
 
+
+
+
+
+/* ===== GRID DOS POKÉMON ===== */
+
+
+.grid-pokemon {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+
+
+/* ===== CARDS ===== */
+
+
+.card-pokemon {
+    background-color: #FFFFFF;
+    border: 2px solid #EBCB42;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+
+.card-pokemon:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.13);
+}
+
+
+
+
+/* NÚMERO DO POKÉMON */
+
+
+.numero-pokemon {
+    width: 100%;
+    text-align: right;
+
+
+    color: #777777;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
+
+/* IMAGEM */
+
+
+.imagem-pokemon {
+    width: 175px;
+    height: 155px;
+
+
+    object-fit: contain;
+
+
+    margin: 5px auto;
+    display:block
+}
+
+
+
+
+/* NOME */
+
+
+.nome-pokemon {
+    color: #202B43;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+
+
+
+/* TIPOS */
+
+
+.tipos-pokemon {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+
+    margin-bottom: 18px;
+}
+
+
+.tipo {
+    background-color: #EBCB42;
+    color: #303642;
+
+
+    padding: 6px 13px;
+    border-radius: 20px;
+
+
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+
+
+/* INFORMAÇÕES */
+
+
+.informacoes-pokemon {
+    width: 100%;
+
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+
+    border-top: 1px solid #D9DEE8;
+    padding-top: 15px;
+
+
+    text-align: center;
+}
+
+
+.informacoes-pokemon div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+.informacoes-pokemon span {
+    color: #777777;
+    font-size: 12px;
+}
+
+
+.informacoes-pokemon strong {
+    color: #202B43;
+    font-size: 14px;
+}
+
+
+
