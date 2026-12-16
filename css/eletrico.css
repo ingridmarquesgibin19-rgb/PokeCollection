@@ -319,6 +319,37 @@ body {
     color: #202B43;
 }
 
+
+.botao-carregar {
+    display: flex;
+    justify-content: center;
+    margin: 35px 0;
+}
+
+.botao-carregar button {
+    background-color:#FFF1B8;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-carregar button:hover {
+    background-color:  #EBCB42;
+    transform: scale(1.05);
+}
+
+.botao-carregar button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
 /* ===== RODAPÉ ===== */
 
 .rodape {
