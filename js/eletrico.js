@@ -84,7 +84,7 @@ function criarCard(pokemon) {
 
     const numero = pokemon.id.toString().padStart(3, "0");
 
-    
+
     const imagem =
         pokemon.sprites.other["official-artwork"].front_default
         || pokemon.sprites.front_default;
@@ -94,44 +94,20 @@ function criarCard(pokemon) {
 
     // TIPOS DO POKÉMON
 
-
     const tipos = pokemon.types.map((item) => {
-
-
         return nomesTipos[item.type.name] || item.type.name;
-
 
     });
 
-
-
-
-    // ALTURA E PESO
-
-
     const altura = (pokemon.height / 10).toFixed(1).replace(".", ",");
-
 
     const peso = (pokemon.weight / 10).toFixed(1).replace(".", ",");
 
 
-
-
-    // PONTOS DE VIDA (HP)
-
-
     const hp = pokemon.stats.find((item) => {
-
-
         return item.stat.name === "hp";
 
-
     }).base_stat;
-
-
-
-
-    // ADICIONAR O CARD NA PÁGINA
 
 
     listaPokemon.innerHTML += `
